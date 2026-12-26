@@ -1,0 +1,94 @@
+GPT-6-Luna: Run 4 Assessment
+
+Run 4 has the highest reported field count, but Run 3 remains the safer baseline. Run 4 preserves most of the important content while introducing a few questionable mappings and conflict classifications.
+
+1. Comparison of all four runs
+Metric	Run 1	Run 2	Run 3	Run 4
+Documents	6	6	6	6
+Reported fields	83	129	142	144
+Review flags	13	3	3	5
+Input tokens	22,426	22,807	22,981	23,137
+Output tokens	5,267	5,525	4,827	4,861
+Total tokens	27,693	28,332	27,808	27,998
+Source completeness verified	No	No	No	No
+2. What's improved in Run 4?
+Page 1: Means-of-transport identifier is separately captured as RP SL 790.
+Page 2: Package count and type are separated rather than combined with the reference number.
+Page 3: Seal mark and date remain separate.
+Page 4: Invoice details and arithmetic remain consistent.
+Page 5: Contact information, delivery details and declarations are preserved.
+Page 6: Barcode-adjacent values and both confirmation statements are retained.
+3. Remaining errors
+Page	Finding	Assessment
+2	MR is assigned as package type	Needs visual confirmation of column alignment
+3	Literal "null" is accepted with review: false	❌ Validation error
+3	Conflict description reports DE24770905353	❌ Incorrect transcription in conflict text
+4–5	Invoice reference suffix difference treated as a material conflict	⚠️ Should normally be an observation unless evidence establishes an error
+6	Handwritten 81184717 has review: false	⚠️ Needs source verification
+6	81184717 is repeated under shipment reference and barcode number	May be valid, but shouldn't inflate completeness
+4. Confirmed issue: Consignee TIN
+
+The handover declaration shows:
+
+DE247709053353
+
+But Run 4's conflict description states:
+
+DE24770905353
+
+One digit is missing from the description.
+
+This is an important example of why conflict summaries must be generated from extracted values, rather than independently retyped by the model.
+
+5. Review flags are still unreliable
+
+Run 4 reports five review flags, but this field is not flagged:
+
+{
+  "key": "means_of_transport_identifier",
+  "value": "null",
+  "confidence": 99,
+  "review": false
+}
+
+
+The validator should override this:
+
+{
+  "key": "means_of_transport_identifier",
+  "value": null,
+  "confidence": 99,
+  "review": true
+}
+
+
+The confidence can remain as model-reported metadata, but the review flag must reflect the placeholder.
+
+6. Recommendation
+
+Do not make another major extraction-prompt change.
+
+Run 4 demonstrates that GPT-6-Luna can capture the important fields, tables and free text.
+
+The remaining work should focus on deterministic validation:
+
+Convert literal placeholders to JSON null.
+Enforce review flags independently of model confidence.
+Validate conflict descriptions against referenced field values.
+Distinguish material identifier conflicts from informational differences.
+Detect duplicate field representations.
+Preserve uncertainty for handwritten references.
+Final verdict
+Area	Assessment
+Document classification	✅
+Invoice extraction	✅
+Delivery-note extraction	✅
+Free-text extraction	✅
+Customs item mapping	⚠️
+Cross-document validation	⚠️
+Review-flag enforcement	❌
+Source completeness	Not verified
+
+My recommendation: Keep Run 3 as the reference baseline and use Run 4 to identify improvements worth retaining.
+
+For your ICD solution, the next meaningful change is a generic deterministic validation layer, not another GPT-6-Luna prompt rewrite.
