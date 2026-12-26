@@ -1,11 +1,11 @@
 {
-  "file_name": "653J3_31072026_102953_2.pdf",
+  "file_name": "653J3_31072026_102953_3.pdf",
   "model": "gpt-6-luna",
   "response_status": "completed",
   "summary": {
     "pages": 6,
     "documents": 6,
-    "fields": 129,
+    "fields": 142,
     "review_flags": 3,
     "model_complete_claim": true
   },
@@ -13,9 +13,9 @@
     {
       "id": 1,
       "type": "transit_accompanying_document",
-      "type_name": "Versandbegleitdokument (EU transit T1)",
+      "type_name": "Versandbegleitdokument (T1)",
       "type_confidence": 99,
-      "type_evidence": "Title “VERSANDBEGLEITDOKUMENT”; EU transit form with MRN and T1",
+      "type_evidence": "EU transit form headed EUROPÄISCHE UNION / VERSANDBEGLEITDOKUMENT; T1 and MRN shown.",
       "title": "Versandbegleitdokument",
       "pages": [
         1
@@ -23,263 +23,295 @@
       "fields": [
         {
           "key": "mrn",
-          "label": "MRN",
+          "label": "mrn",
           "value": "26DE585296409653J3",
           "value_en": null,
           "confidence": 100,
           "review": false
         },
         {
-          "key": "transit_type",
-          "label": "Transit procedure",
+          "key": "declaration_type",
+          "label": "declaration type",
           "value": "T1",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "consignor_name",
-          "label": "Consignor",
-          "value": "SONIMA",
+          "key": "additional_declaration_type",
+          "label": "additional declaration type",
+          "value": "D",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "consignor_address",
-          "label": "Consignor address",
-          "value": "Ruhweg 17, DE67307 Göllheim",
+          "key": "form_numbers",
+          "label": "form numbers",
+          "value": "001 002",
           "value_en": null,
-          "confidence": 98,
-          "review": false
-        },
-        {
-          "key": "consignor_id",
-          "label": "Consignor ID",
-          "value": "DE6177859",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "consignee_name",
-          "label": "Consignee",
-          "value": "DAIMLER TRUCK",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "consignee_address",
-          "label": "Consignee address",
-          "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
-          "value_en": null,
-          "confidence": 98,
-          "review": false
-        },
-        {
-          "key": "consignee_id",
-          "label": "Consignee ID",
-          "value": "DE247709053353656",
-          "value_en": null,
-          "confidence": 95,
-          "review": true
-        },
-        {
-          "key": "principal_name",
-          "label": "Holder of transit procedure",
-          "value": "SONIMA",
-          "value_en": null,
-          "confidence": 98,
-          "review": false
-        },
-        {
-          "key": "principal_id",
-          "label": "Holder ID",
-          "value": "DE6177859",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "lrn",
-          "label": "LRN",
-          "value": "310726/HUITONG/713",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "ucr",
-          "label": "UCR",
-          "value": "986000",
-          "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "item_count",
-          "label": "Goods item count",
+          "label": "item count",
           "value": "1",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "package_count",
-          "label": "Total packages",
+          "label": "package count",
           "value": "1",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "gross_mass_kg",
-          "label": "Total gross mass",
+          "label": "gross mass kg",
           "value": "1186,5",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "security_indicator",
-          "label": "Security indicator",
+          "label": "security indicator",
           "value": "0",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "lrn",
+          "label": "lrn",
+          "value": "310726/HUITONG/713",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "ucr",
+          "label": "ucr",
+          "value": "986000",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "SONIMA",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "Ruhweg 17, DE 67307 Göllheim",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
-          "key": "goods_location",
-          "label": "Location of goods",
-          "value": "B; Y; DE04",
+          "key": "consignor_id",
+          "label": "consignor id",
+          "value": "DE6177859",
           "value_en": null,
-          "confidence": 91,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "loading_place",
-          "label": "Place of loading",
-          "value": "DE; DE04",
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK",
           "value_en": null,
-          "confidence": 91,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_id",
+          "label": "consignee id",
+          "value": "DE247709053353656",
+          "value_en": null,
+          "confidence": 100,
+          "review": true
+        },
+        {
+          "key": "principal_name",
+          "label": "principal name",
+          "value": "SONIMA",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "principal_id",
+          "label": "principal id",
+          "value": "DE6177859",
+          "value_en": null,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "dispatch_country",
-          "label": "Dispatch country",
+          "label": "dispatch country",
           "value": "DE",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "destination_country",
-          "label": "Destination country",
+          "label": "destination country",
           "value": "DE",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "loading_place",
+          "label": "loading place",
+          "value": "DE; DE04",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "goods_location",
+          "label": "goods location",
+          "value": "B; Y; DE04",
+          "value_en": null,
+          "confidence": 95,
           "review": false
         },
         {
           "key": "departure_office",
-          "label": "Office of departure",
+          "label": "departure office",
           "value": "DE005852",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "destination_office",
-          "label": "Office of destination",
+          "label": "destination office",
           "value": "DE006653",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "return_office",
+          "label": "return office",
+          "value": "DE005852, Bruchsal, 76689 Karlsdorf-Neuthard, Simon-Hegele Str. 3, Deutschland",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
           "key": "transport_at_departure",
-          "label": "Means of transport at departure",
+          "label": "transport at departure",
           "value": "[1] 30 RP SL 790 DE",
           "value_en": null,
-          "confidence": 88,
-          "review": false
-        },
-        {
-          "key": "supporting_document",
-          "label": "Supporting document",
-          "value": "[1] N325 HUITONG-986000",
-          "value_en": null,
-          "confidence": 96,
-          "review": false
-        },
-        {
-          "key": "guarantee_reference",
-          "label": "Guarantee reference",
-          "value": "09DE0000000048594",
-          "value_en": null,
-          "confidence": 96,
-          "review": false
-        },
-        {
-          "key": "authorisation",
-          "label": "Authorisation",
-          "value": "1 C521 DEACR9300ZV000004",
-          "value_en": null,
-          "confidence": 91,
-          "review": false
-        },
-        {
-          "key": "security_not_valid_countries",
-          "label": "Countries where security is not valid",
-          "value": "GE; MD; ME",
-          "value_en": null,
-          "confidence": 96,
+          "confidence": 95,
           "review": false
         },
         {
           "key": "domestic_transport_mode",
-          "label": "Inland transport mode",
+          "label": "domestic transport mode",
           "value": "3",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "supporting_document",
+          "label": "supporting document",
+          "value": "[1] N325 HUITONG-986000",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "guarantee_type",
+          "label": "guarantee type",
+          "value": "[1] 1",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "guarantee_reference",
+          "label": "guarantee reference",
+          "value": "09DE0000000048594",
           "value_en": null,
           "confidence": 98,
           "review": false
         },
         {
-          "key": "deadline",
-          "label": "Presentation deadline",
-          "value": "07.08.2026",
+          "key": "authorisation",
+          "label": "authorisation",
+          "value": "1 C521 DEACR9300ZV000004",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "security_not_valid_in",
+          "label": "security not valid in",
+          "value": "GE; MD; ME",
+          "value_en": null,
+          "confidence": 98,
           "review": false
         },
         {
           "key": "control_result",
-          "label": "Control result",
+          "label": "control result",
           "value": "A3",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "seals_count",
-          "label": "Seals applied count",
+          "label": "seals count",
           "value": "0",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "deadline",
+          "label": "deadline",
+          "value": "07.08.2026",
+          "value_en": null,
+          "confidence": 100,
           "review": false
         }
       ],
       "tables": [],
-      "text": null,
+      "text": "Frist [15 11]: 07.08.2026",
       "text_en": null
     },
     {
       "id": 2,
       "type": "transit_item_list",
       "type_name": "Liste der Positionen Versand",
-      "type_confidence": 99,
-      "type_evidence": "Title “LISTE DER POSITIONEN VERSAND”; separate transit goods-item list form",
+      "type_confidence": 100,
+      "type_evidence": "Title reads LISTE DER POSITIONEN VERSAND; itemized continuation list for transit MRN.",
       "title": "Liste der Positionen Versand",
       "pages": [
         2
@@ -287,157 +319,191 @@
       "fields": [
         {
           "key": "mrn",
-          "label": "MRN",
+          "label": "mrn",
           "value": "26DE585296409653J3",
           "value_en": null,
           "confidence": 100,
           "review": false
         },
         {
-          "key": "transit_type",
-          "label": "Transit procedure",
-          "value": "T1",
+          "key": "form_numbers",
+          "label": "form numbers",
+          "value": "002 002",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "1",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "1",
+          "value_en": null,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "consignor_name",
-          "label": "Consignor",
+          "label": "consignor name",
           "value": "SONIMA",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "consignor_address",
-          "label": "Consignor address",
+          "label": "consignor address",
           "value": "Ruhweg 17, DE 67307 Göllheim",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 98,
           "review": false
         },
         {
           "key": "consignor_id",
-          "label": "Consignor ID",
+          "label": "consignor id",
           "value": "DE6177859",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "consignee_name",
-          "label": "Consignee",
+          "label": "consignee name",
           "value": "DAIMLER TRUCK",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "consignee_address",
-          "label": "Consignee address",
+          "label": "consignee address",
           "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
-          "value_en": null,
-          "confidence": 97,
-          "review": false
-        },
-        {
-          "key": "consignee_id",
-          "label": "Consignee ID",
-          "value": "DE247709053353656",
           "value_en": null,
           "confidence": 98,
           "review": false
         },
         {
-          "key": "item_number",
-          "label": "Goods item number",
+          "key": "consignee_id",
+          "label": "consignee id",
+          "value": "DE247709053353656",
+          "value_en": null,
+          "confidence": 100,
+          "review": true
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
           "value": "1",
           "value_en": null,
-          "confidence": 95,
+          "confidence": 99,
           "review": false
         },
         {
-          "key": "package_entry",
-          "label": "Package count, type and marks",
-          "value": "[1] 1 MR 986000",
+          "key": "ucr",
+          "label": "ucr",
+          "value": "986000",
           "value_en": null,
-          "confidence": 88,
+          "confidence": 99,
           "review": false
         },
         {
           "key": "goods_description",
-          "label": "Goods description",
+          "label": "goods description",
           "value": "Stabilisatoren; Drehstabfedern für andere Aufhängesysteme und Teile davon, nicht für die industrielle Montage bestimmt",
           "value_en": "Stabilizers; torsion bars for other suspension systems and parts thereof, not intended for industrial assembly",
-          "confidence": 96,
+          "confidence": 98,
           "review": false
         },
         {
           "key": "commodity_code",
-          "label": "Commodity code",
+          "label": "commodity code",
           "value": "87088055",
           "value_en": null,
-          "confidence": 96,
-          "review": false
-        },
-        {
-          "key": "gross_mass_kg",
-          "label": "Gross mass",
-          "value": "1186,5",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "net_mass_kg",
-          "label": "Net mass",
-          "value": "725",
-          "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "dispatch_country",
-          "label": "Dispatch country",
+          "label": "dispatch country",
           "value": "DE",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "destination_country",
-          "label": "Destination country",
+          "label": "destination country",
           "value": "DE",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "1186,5",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "1186,5",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "725",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "package_entry",
+          "label": "package entry",
+          "value": "[1] 1 MR 986000",
+          "value_en": null,
+          "confidence": 94,
           "review": false
         }
       ],
       "tables": [
         {
-          "title": "Transit item",
+          "title": "Transit goods item",
           "headers": [
-            "Item number",
-            "Package entry",
+            "Declaration item number",
+            "Goods item number",
+            "Package count/type/marks",
             "Goods description",
             "Commodity code",
-            "Gross mass (kg)",
-            "Net mass (kg)",
             "Dispatch country",
-            "Destination country"
+            "Destination country",
+            "Gross mass (kg)",
+            "Net mass (kg)"
           ],
           "rows": [
             {
               "cells": [
                 "1",
+                "1",
                 "[1] 1 MR 986000",
                 "Stabilisatoren; Drehstabfedern für andere Aufhängesysteme und Teile davon, nicht für die industrielle Montage bestimmt",
                 "87088055",
-                "1186,5",
-                "725",
                 "DE",
-                "DE"
+                "DE",
+                "1186,5",
+                "725"
               ],
               "review": false
             }
@@ -451,8 +517,8 @@
       "id": 3,
       "type": "customs_handover_declaration",
       "type_name": "Übergabebeleg/Verpflichtungserklärung für Zollgut",
-      "type_confidence": 99,
-      "type_evidence": "Title “Übergabebeleg/Verpflichtungserklärung für Zollgut”",
+      "type_confidence": 100,
+      "type_evidence": "Title reads Übergabebeleg/Verpflichtungserklärung für Zollgut.",
       "title": "Übergabebeleg/Verpflichtungserklärung für Zollgut",
       "pages": [
         3
@@ -460,7 +526,7 @@
       "fields": [
         {
           "key": "mrn",
-          "label": "MRN",
+          "label": "mrn",
           "value": "26DE585296409653J3",
           "value_en": null,
           "confidence": 100,
@@ -468,119 +534,119 @@
         },
         {
           "key": "reference_number",
-          "label": "Reference number",
+          "label": "reference number",
           "value": "310726/HUITONG/713",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "transit_type",
-          "label": "Procedure",
+          "key": "procedure",
+          "label": "procedure",
           "value": "T1",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "consignor_name",
-          "label": "Consignor/exporter",
+          "label": "consignor name",
           "value": "SONIMA",
           "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "consignor_address",
-          "label": "Consignor address",
-          "value": "Ruhweg 17, DE 67307 Göllheim",
-          "value_en": null,
-          "confidence": 97,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "consignor_id",
-          "label": "Consignor TIN",
+          "label": "consignor id",
           "value": "DE6177859",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "Ruhweg 17, DE 67307 Göllheim",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
           "key": "consignee_name",
-          "label": "Consignee",
+          "label": "consignee name",
           "value": "DAIMLER TRUCK",
           "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "consignee_address",
-          "label": "Consignee address",
-          "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
-          "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "consignee_id",
-          "label": "Consignee TIN",
+          "label": "consignee id",
           "value": "DE247709053353",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 94,
           "review": true
         },
         {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
           "key": "item_count",
-          "label": "Goods positions",
+          "label": "item count",
           "value": "1",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "package_count",
-          "label": "Packages",
+          "label": "package count",
           "value": "1",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "dispatch_country",
-          "label": "Dispatch country",
+          "label": "dispatch country",
           "value": "DE",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "destination_country",
-          "label": "Destination country",
+          "label": "destination country",
           "value": "DE",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "transport_vehicle_mark",
-          "label": "Means of transport identification",
-          "value": null,
+          "key": "means_of_transport_identifier",
+          "label": "means of transport identifier",
+          "value": "null",
           "value_en": null,
-          "confidence": 65,
-          "review": true
+          "confidence": 100,
+          "review": false
         },
         {
           "key": "principal_id",
-          "label": "Principal ID",
+          "label": "principal id",
           "value": "DE6177859",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "principal_name",
-          "label": "Principal",
+          "label": "principal name",
           "value": "SONIMA GmbH",
           "value_en": null,
           "confidence": 99,
@@ -588,63 +654,47 @@
         },
         {
           "key": "departure_office",
-          "label": "Office of departure",
-          "value": "DE005852",
+          "label": "departure office",
+          "value": "DE005852, Zollamt Bruchsal",
           "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "departure_office_name",
-          "label": "Office of departure name",
-          "value": "Zollamt Bruchsal",
-          "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "destination_office",
-          "label": "Office of destination",
-          "value": "DE006653",
+          "label": "destination office",
+          "value": "DE006653, Zollamt Germersheim",
           "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "destination_office_name",
-          "label": "Office of destination name",
-          "value": "Zollamt Germersheim",
-          "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "seal_mark",
-          "label": "Seal mark",
+          "label": "seal mark",
           "value": "WG.-",
           "value_en": null,
-          "confidence": 88,
+          "confidence": 96,
           "review": false
         },
         {
           "key": "deadline",
-          "label": "Stated date",
+          "label": "deadline",
           "value": "07.08.2026",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 100,
           "review": false
         }
       ],
       "tables": [],
-      "text": "Ich / Wir erkläre/n hiermit, dass mir/uns das Versandbegleitdokument (VBD), sowie die darin aufgeführten Waren übergeben wurden. Ich / Wir wurden aufgrund der o.g. Artikel informiert, dass ich/wir die Verpflichtung übernehme(n), die Ware innerhalb der auf dem VBD genannten Frist der Bestimmungszollstelle zu gestellen.",
-      "text_en": "I/we hereby declare that the transit accompanying document (VBD), as well as the goods listed therein, have been handed over to me/us. I/we have been informed under the above-mentioned articles that I/we undertake to present the goods to the customs office of destination within the time limit stated on the VBD."
+      "text": "(gemäß Artikel 92 Abs. 1, Artikel 96 Abs. 1+2 Buchstabe a Zollkodex in Verbindung mit den Artikeln 362, 406 Abs. 3 Zollkodex DVO)\nIch / Wir erkläre/n hiermit, dass mir/uns das Versandbegleitdokument (VBD), sowie die darin aufgeführten Waren übergeben wurden.\nIch / Wir wurden aufgrund der o.g. Artikel informiert, dass ich/wir die Verpflichtung übernehme(n), die Ware innerhalb der auf dem VBD genannten Frist der Bestimmungszollstelle zu gestellen.",
+      "text_en": "(Pursuant to Article 92(1), Article 96(1) and (2)(a) of the Customs Code in conjunction with Articles 362 and 406(3) of the Customs Code Implementing Provisions.)\nI/we hereby declare that the transit accompanying document (VBD) and the goods listed therein have been handed over to me/us.\nI/we have been informed under the above-mentioned articles that I/we undertake to present the goods to the office of destination within the period stated on the VBD."
     },
     {
       "id": 4,
       "type": "proforma_invoice",
       "type_name": "Proforma Invoice",
       "type_confidence": 100,
-      "type_evidence": "Title explicitly reads “Proforma Invoice”",
+      "type_evidence": "Document is titled Proforma Invoice.",
       "title": "Proforma Invoice HUITONG-986000",
       "pages": [
         4
@@ -652,183 +702,199 @@
       "fields": [
         {
           "key": "invoice_number",
-          "label": "Invoice number/reference",
+          "label": "invoice number",
           "value": "HUITONG-986000",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "print_date",
+          "label": "print date",
+          "value": "2026-07-28",
+          "value_en": null,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "document_date",
-          "label": "Document date",
+          "label": "document date",
           "value": "2026-07-28",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "seller_name",
-          "label": "Beneficiary/seller",
+          "label": "seller name",
           "value": "Anqing Huitong Automotive Parts co Ldt",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 99,
           "review": false
         },
         {
           "key": "seller_address",
-          "label": "Seller address",
+          "label": "seller address",
           "value": "Tongxiang South Road, Tongcheng Economic Development Zone, Anhui Province, Peoples Republic of China",
-          "value_en": null,
-          "confidence": 95,
-          "review": false
-        },
-        {
-          "key": "supplier_id",
-          "label": "Supplier ID",
-          "value": "15138779A",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "buyer_name",
-          "label": "Invoice to",
-          "value": "Daimler Truck AG",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "buyer_address",
-          "label": "Buyer address",
-          "value": "Werk 060 HPC KT60, 76742 Wörth",
-          "value_en": null,
-          "confidence": 97,
-          "review": false
-        },
-        {
-          "key": "customer_number",
-          "label": "Customer number",
-          "value": "060",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "customer_vat_number",
-          "label": "Customer VAT number",
-          "value": "DE321281771",
-          "value_en": null,
-          "confidence": 97,
-          "review": false
-        },
-        {
-          "key": "delivery_note_number",
-          "label": "Delivery note number",
-          "value": "986000",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "order_number",
-          "label": "Order number",
-          "value": "5504648779",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "import_invoice_number",
-          "label": "Import invoice reference",
-          "value": "HTDML260424",
-          "value_en": null,
-          "confidence": 97,
-          "review": false
-        },
-        {
-          "key": "part_number",
-          "label": "Part number",
-          "value": "A9603102039",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "quantity",
-          "label": "Quantity",
-          "value": "45",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "unit_price",
-          "label": "Unit price",
-          "value": "75,44 EUR",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "vat_rate",
-          "label": "VAT rate",
-          "value": "0,0",
           "value_en": null,
           "confidence": 98,
           "review": false
         },
         {
-          "key": "total_amount",
-          "label": "Total net",
-          "value": "3.394,80",
+          "key": "supplier_id",
+          "label": "supplier id",
+          "value": "15138779A",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "buyer_name",
+          "label": "buyer name",
+          "value": "Daimler Truck AG",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "buyer_address",
+          "label": "buyer address",
+          "value": "Werk 060 HPC KT60, 76742 Wörth",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
-          "key": "vat_amount",
-          "label": "Total VAT",
-          "value": "0,00",
+          "key": "customer_number",
+          "label": "customer number",
+          "value": "060",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "customer_vat_number",
+          "label": "customer vat number",
+          "value": "DE321281771",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
-          "key": "total_due",
-          "label": "Total due",
-          "value": "3.394,80",
+          "key": "delivery_note_number",
+          "label": "delivery note number",
+          "value": "986000",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "order_number",
+          "label": "order number",
+          "value": "5504648779",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "import_invoice_number",
+          "label": "import invoice number",
+          "value": "HTDML260424",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9603102039",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "quantity",
+          "label": "quantity",
+          "value": "45",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "unit_price",
+          "label": "unit price",
+          "value": "75,44 EUR",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "vat_rate",
+          "label": "vat rate",
+          "value": "0,0",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
-          "key": "currency",
-          "label": "Currency",
-          "value": "EUR",
+          "key": "line_amount",
+          "label": "line amount",
+          "value": "3.394,80 EUR",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "country_of_origin",
-          "label": "Country of origin",
+          "label": "country of origin",
           "value": "CN",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "total_net",
+          "label": "total net",
+          "value": "3.394,80 EUR",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "total_vat",
+          "label": "total vat",
+          "value": "0,00 EUR",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "total_due",
+          "label": "total due",
+          "value": "3.394,80 EUR",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "currency",
+          "label": "currency",
+          "value": "EUR",
+          "value_en": null,
+          "confidence": 100,
           "review": false
         }
       ],
       "tables": [
         {
-          "title": "Invoice line item",
+          "title": "Invoice line items",
           "headers": [
             "Order number",
             "Import invoice",
             "Part number",
             "Quantity",
             "Unit price",
-            "VAT rate",
+            "VAT %",
             "Amount",
             "Currency"
           ],
@@ -857,135 +923,167 @@
       "type": "delivery_note",
       "type_name": "Lieferschein",
       "type_confidence": 100,
-      "type_evidence": "Title “Lieferschein Nr.”",
+      "type_evidence": "Title reads Lieferschein Nr.",
       "title": "Lieferschein Nr. 986000",
       "pages": [
         5
       ],
       "fields": [
         {
+          "key": "document_date",
+          "label": "document date",
+          "value": "28.07.2026",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "contact_person",
+          "label": "contact person",
+          "value": "VKELLER",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
           "key": "delivery_note_number",
-          "label": "Delivery note number",
+          "label": "delivery note number",
           "value": "986000",
           "value_en": null,
           "confidence": 100,
           "review": false
         },
         {
-          "key": "document_date",
-          "label": "Date",
-          "value": "28.07.2026",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "clerk",
-          "label": "Clerk",
-          "value": "VKELLER",
-          "value_en": null,
-          "confidence": 98,
-          "review": false
-        },
-        {
           "key": "sender_name",
-          "label": "Sender",
+          "label": "sender name",
           "value": "SONIMA GmbH",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "sender_address",
-          "label": "Sender address",
+          "label": "sender address",
           "value": "Ruhweg 17, DE-67307 Göllheim",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 99,
           "review": false
         },
         {
           "key": "recipient_name",
-          "label": "Recipient",
+          "label": "recipient name",
           "value": "Daimler Truck AG",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "delivery_address",
+          "label": "delivery address",
+          "value": "Werk 060 HPC KT60, 76742 Wörth",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
-          "key": "recipient_address",
-          "label": "Recipient address",
-          "value": "Werk 060 HPC KT60, 76742 Wörth",
+          "key": "phone",
+          "label": "phone",
+          "value": "+49-6351/99997-0",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "fax",
+          "label": "fax",
+          "value": "+49-6351/99997-129",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "email",
+          "label": "email",
+          "value": "info@sonima.net",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "website",
+          "label": "website",
+          "value": "www.sonima.net",
+          "value_en": null,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "order_number",
-          "label": "Order number",
+          "label": "order number",
           "value": "5504648779",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "part_number",
-          "label": "Part number",
+          "label": "part number",
           "value": "A9603102039",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "goods_description",
-          "label": "Goods description",
+          "key": "item_description",
+          "label": "item description",
           "value": "Kabinen Stabilisator",
-          "value_en": "Cabin stabilizer",
-          "confidence": 96,
+          "value_en": null,
+          "confidence": 99,
           "review": false
         },
         {
           "key": "manufacturer",
-          "label": "Manufacturer",
+          "label": "manufacturer",
           "value": "HUITONG",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "supplier_id",
-          "label": "Supplier number",
+          "key": "supplier_number",
+          "label": "supplier number",
           "value": "15138779A",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "import_invoice_number",
+          "label": "import invoice number",
+          "value": "HTDML26042401",
           "value_en": null,
           "confidence": 99,
           "review": false
         },
         {
-          "key": "import_reference",
-          "label": "Import invoice reference",
-          "value": "HTDML26042401",
-          "value_en": null,
-          "confidence": 96,
-          "review": false
-        },
-        {
           "key": "delivery_quantity",
-          "label": "Delivery quantity",
+          "label": "delivery quantity",
           "value": "45",
           "value_en": null,
-          "confidence": 98,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "package_type",
-          "label": "Packaging",
+          "label": "package type",
           "value": "Gestell 2",
-          "value_en": "Rack 2",
-          "confidence": 91,
+          "value_en": null,
+          "confidence": 95,
           "review": false
         },
         {
-          "key": "package_count",
-          "label": "Package count",
+          "key": "package_quantity",
+          "label": "package quantity",
           "value": "1",
           "value_en": null,
           "confidence": 99,
@@ -993,7 +1091,7 @@
         },
         {
           "key": "gross_mass_kg",
-          "label": "Gross mass",
+          "label": "gross mass kg",
           "value": "1.187",
           "value_en": null,
           "confidence": 99,
@@ -1001,35 +1099,43 @@
         },
         {
           "key": "net_mass_kg",
-          "label": "Net mass",
+          "label": "net mass kg",
           "value": "725",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "packaging_control_number",
-          "label": "Packaging control number",
+          "key": "packaging_control_code",
+          "label": "packaging control code",
           "value": "200010",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "packaging_control_quantity",
+          "label": "packaging control quantity",
+          "value": "1",
+          "value_en": null,
+          "confidence": 99,
           "review": false
         }
       ],
       "tables": [
         {
-          "title": "Delivery items",
+          "title": "Delivery line items",
           "headers": [
             "Position",
             "Order number",
             "Part number",
-            "Goods description",
+            "Description",
             "Manufacturer",
             "Supplier number",
-            "Import reference",
+            "Import invoice",
             "Delivery quantity",
             "Packaging",
-            "Package count"
+            "Package quantity"
           ],
           "rows": [
             {
@@ -1050,178 +1156,178 @@
           ]
         }
       ],
-      "text": "Unterschrift, obige Ware vollständig und in einwandfreiem Zustand übernommen zu haben: Transportschäden sind unverzüglich an SONIMA GmbH zu melden. Für etwaige Schäden, die nicht sofort gemeldet werden kann keine Haftung übernommen werden. Der Warenempfänger bestätigt, obige Ware vollständig und in einwandfreiem Zustand übernommen zu haben.",
-      "text_en": "Signature confirming that the above goods have been received complete and in perfect condition: transport damage must be reported to SONIMA GmbH without delay. No liability can be accepted for damage that is not reported immediately. The recipient confirms that the above goods have been received complete and in perfect condition."
+      "text": "Unterschrift, obige Ware vollständig und in einwandfreiem Zustand übernommen zu haben: Transportschäden sind unverzüglich an SONIMA GmbH zu melden. Für etwaige Schäden, die nicht sofort gemeldet werden, kann keine Haftung übernommen werden.\nDer Warenempfänger bestätigt, obige Ware vollständig und in einwandfreiem Zustand übernommen zu haben.",
+      "text_en": "Signature confirming receipt of the above goods complete and in perfect condition: Transport damage must be reported to SONIMA GmbH without delay. No liability can be accepted for damage that is not reported immediately.\nThe recipient of the goods confirms having received the above goods complete and in perfect condition."
     },
     {
       "id": 6,
       "type": "forwarding_order",
       "type_name": "Speditionsauftrag",
       "type_confidence": 100,
-      "type_evidence": "Title “SPEDITIONS AUFTRAG”",
+      "type_evidence": "Document title reads SPEDITIONS AUFTRAG.",
       "title": "Speditionsauftrag",
       "pages": [
         6
       ],
       "fields": [
         {
-          "key": "supplier_id",
-          "label": "Supplier number",
+          "key": "supplier_number",
+          "label": "supplier number",
           "value": "15138779A",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
           "review": false
         },
         {
           "key": "sender_name",
-          "label": "Sender/supplier",
+          "label": "sender name",
           "value": "Sonima GmbH i.A. Anqing Huitong Automotive Parts Co.,LTD",
-          "value_en": null,
-          "confidence": 93,
-          "review": false
-        },
-        {
-          "key": "sender_address",
-          "label": "Sender address",
-          "value": "Goodyearstraße 1, 76661 Philippsburg",
-          "value_en": null,
-          "confidence": 96,
-          "review": false
-        },
-        {
-          "key": "forwarder_number",
-          "label": "Forwarder number",
-          "value": "17129339",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "shipment_reference",
-          "label": "Shipment/load reference",
-          "value": "81184717",
-          "value_en": null,
-          "confidence": 94,
-          "review": false
-        },
-        {
-          "key": "barcode_reference",
-          "label": "Barcode/reference number",
-          "value": "81184717",
-          "value_en": null,
-          "confidence": 90,
-          "review": false
-        },
-        {
-          "key": "carrier_reference",
-          "label": "Carrier reference",
-          "value": "713",
-          "value_en": null,
-          "confidence": 96,
-          "review": false
-        },
-        {
-          "key": "gross_mass_kg",
-          "label": "Gross mass",
-          "value": "1186,5",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "fax_reference",
-          "label": "Fax reference",
-          "value": "efax -301",
-          "value_en": null,
-          "confidence": 88,
-          "review": false
-        },
-        {
-          "key": "bordero_reference",
-          "label": "Bordero/load list reference",
-          "value": "SONIMA GmbH i.A.PHILIPPSBU",
-          "value_en": null,
-          "confidence": 75,
-          "review": false
-        },
-        {
-          "key": "recipient_name",
-          "label": "Delivery/unloading recipient",
-          "value": "Daimler Truck AG",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "delivery_address",
-          "label": "Delivery address",
-          "value": "Mercedesstraße, ABS 713, Warenannahme / Tor2 Leitstelle, 76742 Wörth",
-          "value_en": null,
-          "confidence": 96,
-          "review": false
-        },
-        {
-          "key": "pickup_date",
-          "label": "Requested pickup date",
-          "value": "30.07.2026",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "arrival_date",
-          "label": "Arrival date",
-          "value": "31.07.2026",
-          "value_en": null,
-          "confidence": 99,
-          "review": false
-        },
-        {
-          "key": "delivery_note_number",
-          "label": "Delivery note number",
-          "value": "986000",
           "value_en": null,
           "confidence": 97,
           "review": false
         },
         {
-          "key": "package_count",
-          "label": "Package count",
-          "value": "1",
+          "key": "sender_address",
+          "label": "sender address",
+          "value": "Goodyearstraße 1, 76661 Philippsburg",
           "value_en": null,
           "confidence": 98,
           "review": false
         },
         {
-          "key": "packaging_code",
-          "label": "Packaging code",
+          "key": "shipment_reference",
+          "label": "shipment reference",
+          "value": "81184717",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "forwarder_number",
+          "label": "forwarder number",
+          "value": "17129339",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "barcode_gross_mass_kg",
+          "label": "barcode gross mass kg",
+          "value": "1187 kg",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "barcode_reference",
+          "label": "barcode reference",
+          "value": "713",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "barcode_text",
+          "label": "barcode text",
+          "value": "efax -301",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "recipient_name",
+          "label": "recipient name",
+          "value": "Daimler Truck AG",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "delivery_address",
+          "label": "delivery address",
+          "value": "Mercedesstraße, ABS 713, Warenannahme / Tor2 Leitstelle, 76742 Wörth",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "pickup_date",
+          "label": "pickup date",
+          "value": "30.07.2026",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "arrival_date",
+          "label": "arrival date",
+          "value": "31.07.2026",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "delivery_note_number",
+          "label": "delivery note number",
+          "value": "986000",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "1",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "package_type",
+          "label": "package type",
           "value": "200010",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 99,
           "review": false
         },
         {
           "key": "goods_description",
-          "label": "Contents",
+          "label": "goods description",
           "value": "ZB STABILISATOR",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 99,
           "review": false
         },
         {
           "key": "load_carrier_mass_kg",
-          "label": "Load carrier mass",
+          "label": "load carrier mass kg",
           "value": "462",
           "value_en": null,
-          "confidence": 97,
+          "confidence": 100,
           "review": false
         },
         {
-          "key": "gross_weight_total_kg",
-          "label": "Total gross weight",
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "1186,5",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "total_gross_mass_kg",
+          "label": "total gross mass kg",
           "value": "1.186,50",
           "value_en": null,
-          "confidence": 99,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "barcode_customer_reference",
+          "label": "barcode customer reference",
+          "value": "SONIMA GmbH i.A.PHILIPPSBU",
+          "value_en": null,
+          "confidence": 90,
           "review": false
         }
       ],
@@ -1251,29 +1357,30 @@
           ]
         }
       ],
-      "text": "Achtung! Zollgut. Es gelten die Allgemeinen Deutschen Spediteurbedingungen (ADSp). Gerichtsstand ist der Firmensitz des Versandspediteurs.",
-      "text_en": "Attention! Goods under customs control. The German Freight Forwarders’ Standard Terms and Conditions (ADSp) apply. The place of jurisdiction is the registered office of the forwarding agent."
+      "text": "Achtung! Zollgut\nEmpfangsbestätigung des Warenempfängers: obige Sendung vollständig und in ordnungsgemäßem Zustand erhalten.\nÜbernahmebestätigung des Fahrers: obige Sendung vollständig und in ordnungsgemäßem Zustand übernommen.\nEs gelten die Allgemeinen Deutschen Spediteurbedingungen (ADSp). Gerichtsstand ist der Firmensitz des Versandspediteurs.",
+      "text_en": "Attention! Goods under customs control.\nRecipient's acknowledgment: the above shipment received complete and in proper condition.\nDriver's acknowledgment: the above shipment taken over complete and in proper condition.\nThe German Freight Forwarders' Standard Terms and Conditions (ADSp) apply. Place of jurisdiction is the registered office of the forwarding agent."
     }
   ],
   "conflicts": [
     {
       "refs": [
         "1:consignee_id",
+        "2:consignee_id",
         "3:consignee_id"
       ],
-      "description": "Consignee ID is printed as DE247709053353656 on the transit document and item list, but truncated to DE247709053353 on the handover declaration."
+      "description": "The transit form and item list show consignee ID DE247709053353656; the handover declaration prints the shorter TIN DE247709053353."
     }
   ],
   "observations": [
-    "Gross mass appears as 1186,5 / 1186,50 kg in transit and forwarding paperwork and as 1.187 kg on the delivery note (rounded).",
-    "Invoice amount calculation is consistent: 45 × 75,44 EUR = 3.394,80 EUR.",
-    "The proforma invoice import reference is HTDML260424; the delivery note prints HTDML26042401."
+    "Transit gross mass is printed as 1186,5 kg; delivery note rounds/displays it as 1.187 kg; forwarding order shows 1186,5 and total 1.186,50 kg.",
+    "Invoice import invoice reference is HTDML260424; delivery note gives HTDML26042401.",
+    "Forwarding-order barcode includes separate printed values 81184717, 713, 1187 kg, and efax -301."
   ],
   "missing": [],
   "token_usage": {
-    "input_tokens": 22807,
-    "output_tokens": 5525,
-    "total_tokens": 28332,
-    "reasoning_tokens": 45
+    "input_tokens": 22981,
+    "output_tokens": 4827,
+    "total_tokens": 27808,
+    "reasoning_tokens": 41
   }
 }
