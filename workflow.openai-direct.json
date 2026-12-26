@@ -2832,8 +2832,7 @@
         "runAfter": {
           "Try_Process_PDF": [
             "Failed",
-            "TimedOut",
-            "Aborted"
+            "TimedOut"
           ]
         },
         "actions": {
