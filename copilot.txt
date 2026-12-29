@@ -1,1 +1,1 @@
-Workflow validation failed for the workflow 'OpenAI_E2E'. {"error":{"code":"InvalidTemplate","message":"The template validation failed: 'The 'runAfter' property of template action 'Catch_Workflow_Error' at line '1' and column '67516' is not valid. The status for action 'Try_Process_PDF' contains invalid values 'Aborted'. Valid values are 'Succeeded, Failed, TimedOut, Skipped'.'."}}
+https://oaiswcoaiicddev01.openai.azure.com/openai/v1/responses
